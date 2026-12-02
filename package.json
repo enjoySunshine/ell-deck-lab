@@ -1,0 +1,36 @@
+{
+  "name": "ell-deck-lab",
+  "version": "2.0.0",
+  "description": "An L-shaped deck and the outline that drops its inner corner.",
+  "type": "module",
+  "main": "index.js",
+  "exports": "./index.js",
+  "dependencies": {
+    "point-in-polygon": "^1.1.0",
+    "rbush": "^4.0.1",
+    "robust-predicates": "^3.0.3",
+    "tinyqueue": "^3.0.0"
+  },
+  "devDependencies": {
+    "eslint": "^10.15.0",
+    "eslint-config-mourner": "^5.0.2"
+  },
+  "scripts": {
+    "test": "node test/test.js"
+  },
+  "keywords": [
+    "concave",
+    "hull",
+    "algorithm",
+    "geometry",
+    "shape",
+    "outline"
+  ],
+  "eslintConfig": {
+    "extends": "mourner"
+  },
+  "files": [
+    "index.js"
+  ],
+  "license": "ISC"
+}
