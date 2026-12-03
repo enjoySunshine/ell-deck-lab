@@ -16,7 +16,8 @@
     "eslint-config-mourner": "^5.0.2"
   },
   "scripts": {
-    "test": "node test/test.js"
+    "test": "node test/test.js && node --test test/deck.test.js",
+    "viz": "node viz/build.js"
   },
   "keywords": [
     "concave",

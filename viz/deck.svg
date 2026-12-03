@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -40 600 650" width="600" height="650" font-family="sans-serif">
+  <rect x="0" y="-40" width="600" height="650" fill="#ffffff"/>
+
+  <text x="300" y="-14" text-anchor="middle" font-size="12" fill="#868e96">外框 6 × 6 = 36</text>
+
+  <rect x="60" y="60" width="480" height="480"
+        fill="none" stroke="#adb5bd" stroke-width="1" stroke-dasharray="6 4"/>
+
+  <rect x="220" y="60" width="320" height="320"
+        fill="#f8f9fa" stroke="#adb5bd" stroke-width="1" stroke-dasharray="6 4"/>
+  <text x="428" y="80" text-anchor="middle" font-size="12" fill="#868e96">缺块 4 × 4 = 16</text>
+
+  <polygon points="540,540 60,540 60,60 220,60 220,380 540,380" fill="#cfe3f3" stroke="none"/>
+  <text x="140" y="140" text-anchor="middle" font-size="12" fill="#1864ab">台板 20 = 36 − 16</text>
+
+  <polygon points="220,380 220,60 540,380" fill="#f8d7bd" fill-opacity="0.95" stroke="none"/>
+  <text x="404" y="340" text-anchor="middle" font-size="11" fill="#c2410c">多出的 8 = 4 × 4 ÷ 2</text>
+
+  <polygon points="540,540 60,540 60,60 220,60 220,380 540,380 540,540" fill="none" stroke="#1f6feb" stroke-width="4" stroke-linejoin="round"/>
+  <polygon points="540,540 60,540 60,60 220,60 540,380 540,540" fill="none" stroke="#d9480f" stroke-width="2.5" stroke-dasharray="8 5" stroke-linejoin="round"/>
+
+  <text x="300" y="570" text-anchor="middle" font-size="12" fill="#1f6feb">凹度 1：6 角，面积 20，丁在圈上（蓝实线）</text>
+  <text x="300" y="590" text-anchor="middle" font-size="12" fill="#d9480f">凹度 2：5 角，面积 28，丁离圈（橙虚线）</text>
+
+  <text x="548" y="556" text-anchor="start" font-size="15" fill="#212529">乙</text>
+<text x="52" y="556" text-anchor="end" font-size="15" fill="#212529">甲</text>
+<text x="52" y="52" text-anchor="end" font-size="15" fill="#212529">己</text>
+<text x="212" y="52" text-anchor="end" font-size="15" fill="#212529">戊</text>
+<text x="228" y="398" text-anchor="start" font-size="15" fill="#1f6feb">丁</text>
+<text x="530" y="372" text-anchor="end" font-size="15" fill="#212529">丙</text>
+  <circle cx="140" cy="460" r="9" fill="#2f9e44" stroke="#ffffff" stroke-width="2"/><text x="154" y="464" font-size="11" fill="#343a40">(1, 1) 两圈都在</text>
+<circle cx="460" cy="460" r="9" fill="#2f9e44" stroke="#ffffff" stroke-width="2"/><text x="474" y="464" font-size="11" fill="#343a40">(5, 1) 两圈都在</text>
+<circle cx="300" cy="300" r="9" fill="#e8590c" stroke="#ffffff" stroke-width="2"/><text x="314" y="304" font-size="11" fill="#343a40">(3, 3) 只在凹度 2</text>
+<circle cx="220" cy="220" r="9" fill="#e8590c" stroke="#ffffff" stroke-width="2"/><text x="234" y="224" font-size="11" fill="#343a40">(2, 4) 只在凹度 2</text>
+<circle cx="380" cy="220" r="9" fill="#ffffff" stroke="#212529" stroke-width="2" stroke-dasharray="3 3"/><text x="380" y="224" text-anchor="middle" font-size="12" fill="#212529">×</text><text x="394" y="224" font-size="11" fill="#343a40">(4, 4) 两圈都不在</text>
+</svg>
